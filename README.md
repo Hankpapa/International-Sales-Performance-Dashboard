@@ -4,6 +4,10 @@ An interactive Power BI portfolio project for analyzing sales performance,
 target attainment, geographic trends, and product performance across Canada,
 France, and Germany.
 
+## Dashboard Preview
+
+![Executive sales overview](screenshots/01_total.png)
+
 ## Project Overview
 
 The report provides a five-page analytical experience designed to help users:
@@ -27,6 +31,24 @@ The report provides a five-page analytical experience designed to help users:
 5. **2026 Scenario Analysis** — simulated monthly sales, adjustable quota
    increases, targets, gaps, and target status
 
+## Report Gallery
+
+### Year and Quarter Analysis
+
+![Year and quarter analysis](screenshots/02_year.png)
+
+### Country Analysis
+
+![Country sales analysis](screenshots/03_country.png)
+
+### Product Analysis
+
+![Product performance analysis](screenshots/04_product.png)
+
+### Data Model
+
+![Power BI data model](screenshots/07_tables.png)
+
 ## Key Features
 
 - Interactive country and year filters
@@ -36,6 +58,7 @@ The report provides a five-page analytical experience designed to help users:
 - Product hierarchy and decomposition-tree exploration
 - Dynamic DAX measures for variance and performance tracking
 - Adjustable 2026 scenario simulation
+- Embedded country flags that do not depend on external image hosting
 
 ## Tools and Skills
 
