@@ -1,0 +1,17 @@
+# Local inspection output
+.assignment2_inspect/
+
+# Raw source data containing customer-level fields
+Canada facts/
+Dimensions/
+Objectives/
+Other Countries facts/
+
+# Course branding and local image assets
+Flags and pictures/
+
+# Power BI temporary and backup files
+*.pbitmp
+*.bak
+~$*
+
